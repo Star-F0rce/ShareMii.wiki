@@ -1,3 +1,4 @@
+# .ltd Info
 ## About
 This page documents the patterns of the .ltd files exported by the program. Most of it can be used as a hexpat in ImHex if you'd like to see it visually.
 ## Current Version
